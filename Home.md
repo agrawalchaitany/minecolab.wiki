@@ -17,7 +17,7 @@
 ### 🔹 Prerequisites
 Before you begin, ensure you have the following:
 - ✅ A **Google Account** (for Colab access)
-- ✅ Access to **[[Google Colab](https://colab.research.google.com/)](https://colab.research.google.com)**
+- ✅ Access to **[Google Colab](https://colab.research.google.com/)**
 - ✅ A **fork or copy** of the Minecolab repository
 
 ### 🔹 Installation & Setup
