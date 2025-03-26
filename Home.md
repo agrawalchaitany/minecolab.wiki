@@ -109,4 +109,4 @@ We welcome contributions! To contribute:
 ## 📜 License
 This project is licensed under the **MIT License**.
 
-For more details, visit the **[[GitHub Repository](https://github.com/agrawalchaitany/minecolab)](https://github.com/agrawalchaitany/minecolab)**.
+For more details, visit the **[[GitHub Repository](https://github.com/agrawalchaitany/minecolab)]**.
